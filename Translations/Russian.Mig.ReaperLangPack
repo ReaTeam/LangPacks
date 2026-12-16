@@ -1,6 +1,7 @@
 #NAME:Russian.Mig
 #AUTHOR:Migelius
 #VERSION:7.86
+#PROVIDES:[win64] .
 
 
 [about]
